@@ -1,0 +1,35 @@
+# 电商平台 Web 自动化测试项目
+# 目标站点: https://www.saucedemo.com (Sauce Labs 官方测试练习站)
+# Python + Selenium + Pytest + Allure + Page Object Model
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 测试报告
+reports/
+allure-results/
+allure-report/
+test-results/
+
+# 截图
+screenshots/
+*.png
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
