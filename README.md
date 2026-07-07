@@ -7,7 +7,7 @@
 
 基于 **Python + Selenium + Pytest + Allure** 的 Web 自动化测试框架，采用 **Page Object Model** 设计模式，以 [SauceDemo](https://www.saucedemo.com) 为测试目标站点，覆盖电商核心业务流程。
 
-> 🎯 该项目为软件测试实习求职项目，展示自动化测试工程化能力。
+> 🎯 该项目为软件测试项目，展示自动化测试工程化能力。
 
 ---
 
